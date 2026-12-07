@@ -167,3 +167,11 @@ pnpm test:router
 ```
 
 如已安装 Chrome，可将 `PLAYWRIGHT_CHROMIUM_CHANNEL` 设为 `chrome`。GitHub Actions 在 Ubuntu 上执行同一组验证。
+
+## 支持项目
+
+如果这个项目帮你少折腾了一点时间，欢迎点个 Star 支持一下，也欢迎提交 Issue 和 PR，让脚本变得更好用！
+
+### Star History Chart
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Alice-Marx/FrameRelay&type=Date)](https://www.star-history.com/?repos=Alice-Marx%2FFrameRelay&type=date)
